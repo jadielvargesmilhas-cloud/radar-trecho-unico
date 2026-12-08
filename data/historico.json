@@ -909,6 +909,24 @@
           "opcoes": 7,
           "quando": "2026-12-06T19:05:58+00:00",
           "por_pessoa": 4349
+        },
+        {
+          "preco_total": 8715,
+          "fonte": "SerpApi",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDNqBRIDTUFEcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "MAD",
+          "companhia": "Tap Air Portugal",
+          "escalas": 1,
+          "duracao_min": 1855,
+          "saida": "20:10",
+          "opcoes": 9,
+          "nivel": "typical",
+          "faixa_tipica": [
+            8700,
+            11500
+          ],
+          "quando": "2026-12-08T00:26:52+00:00",
+          "por_pessoa": 4358
         }
       ],
       "origem": "MAD",
@@ -1834,6 +1852,24 @@
           "opcoes": 8,
           "quando": "2026-12-06T19:06:02+00:00",
           "por_pessoa": 5166
+        },
+        {
+          "preco_total": 5774,
+          "fonte": "SerpApi",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDNqBRIDTElTcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "LIS",
+          "companhia": "Gol",
+          "escalas": 2,
+          "duracao_min": 1075,
+          "saida": "23:40",
+          "opcoes": 13,
+          "nivel": "low",
+          "faixa_tipica": [
+            8900,
+            13000
+          ],
+          "quando": "2026-12-08T00:26:58+00:00",
+          "por_pessoa": 2887
         }
       ],
       "origem": "LIS",
@@ -2743,6 +2779,19 @@
           "opcoes": 7,
           "quando": "2026-12-06T19:06:07+00:00",
           "por_pessoa": 5128
+        },
+        {
+          "preco_total": 10270,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDNqBRIDQkNOcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "BCN",
+          "companhia": "Tap Air Portugal + Gol",
+          "escalas": 2,
+          "duracao_min": 685,
+          "saida": "15:00",
+          "opcoes": 8,
+          "quando": "2026-12-08T00:22:57+00:00",
+          "por_pessoa": 5135
         }
       ],
       "origem": "BCN",
@@ -3658,6 +3707,19 @@
           "opcoes": 9,
           "quando": "2026-12-06T19:06:15+00:00",
           "por_pessoa": 5444
+        },
+        {
+          "preco_total": 10910,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDNqBRIDT1JZcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "ORY",
+          "companhia": "Air Europa",
+          "escalas": 1,
+          "duracao_min": 655,
+          "saida": "19:30",
+          "opcoes": 9,
+          "quando": "2026-12-08T00:23:06+00:00",
+          "por_pessoa": 5455
         }
       ],
       "origem": "PAR",
@@ -4573,6 +4635,19 @@
           "opcoes": 8,
           "quando": "2026-12-06T19:06:20+00:00",
           "por_pessoa": 4090
+        },
+        {
+          "preco_total": 7750,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDRqBRIDTUFEcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "MAD",
+          "companhia": "Tap Air Portugal",
+          "escalas": 1,
+          "duracao_min": 610,
+          "saida": "22:25",
+          "opcoes": 8,
+          "quando": "2026-12-08T00:23:19+00:00",
+          "por_pessoa": 3875
         }
       ],
       "origem": "MAD",
@@ -5480,6 +5555,19 @@
           "opcoes": 7,
           "quando": "2026-12-06T19:06:24+00:00",
           "por_pessoa": 5178
+        },
+        {
+          "preco_total": 10377,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDRqBRIDTElTcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "LIS",
+          "companhia": "Tap Air Portugal + Gol",
+          "escalas": 1,
+          "duracao_min": 565,
+          "saida": "17:45",
+          "opcoes": 6,
+          "quando": "2026-12-08T00:23:24+00:00",
+          "por_pessoa": 5188
         }
       ],
       "origem": "LIS",
@@ -6461,6 +6549,19 @@
           "opcoes": 8,
           "quando": "2026-12-06T19:06:28+00:00",
           "por_pessoa": 4768
+        },
+        {
+          "preco_total": 10245,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDRqBRIDQkNOcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "BCN",
+          "companhia": "Tap Air Portugal + Gol",
+          "escalas": 2,
+          "duracao_min": 675,
+          "saida": "15:00",
+          "opcoes": 8,
+          "quando": "2026-12-08T00:23:28+00:00",
+          "por_pessoa": 5122
         }
       ],
       "origem": "BCN",
@@ -7351,6 +7452,19 @@
           "opcoes": 8,
           "quando": "2026-12-06T19:06:37+00:00",
           "por_pessoa": 4916
+        },
+        {
+          "preco_total": 9852,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDRqBRIDT1JZcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "ORY",
+          "companhia": "Tap Air Portugal",
+          "escalas": 1,
+          "duracao_min": 680,
+          "saida": "12:00",
+          "opcoes": 9,
+          "quando": "2026-12-08T00:23:37+00:00",
+          "por_pessoa": 4926
         }
       ],
       "origem": "PAR",
@@ -8253,6 +8367,19 @@
           "opcoes": 9,
           "quando": "2026-12-06T19:06:42+00:00",
           "por_pessoa": 4532
+        },
+        {
+          "preco_total": 9083,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDVqBRIDTUFEcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "MAD",
+          "companhia": "Aerolineas Argentinas",
+          "escalas": 1,
+          "duracao_min": 1045,
+          "saida": "20:05",
+          "opcoes": 9,
+          "quando": "2026-12-08T00:23:50+00:00",
+          "por_pessoa": 4542
         }
       ],
       "origem": "MAD",
@@ -9168,6 +9295,19 @@
           "opcoes": 5,
           "quando": "2026-12-06T19:06:46+00:00",
           "por_pessoa": 4875
+        },
+        {
+          "preco_total": 9770,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDVqBRIDTElTcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "LIS",
+          "companhia": "LATAM",
+          "escalas": 2,
+          "duracao_min": 780,
+          "saida": "19:20",
+          "opcoes": 5,
+          "quando": "2026-12-08T00:23:55+00:00",
+          "por_pessoa": 4885
         }
       ],
       "origem": "LIS",
@@ -10133,6 +10273,19 @@
           "opcoes": 7,
           "quando": "2026-12-06T19:06:51+00:00",
           "por_pessoa": 4878
+        },
+        {
+          "preco_total": 10245,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDVqBRIDQkNOcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "BCN",
+          "companhia": "Tap Air Portugal + Gol",
+          "escalas": 2,
+          "duracao_min": 675,
+          "saida": "15:00",
+          "opcoes": 8,
+          "quando": "2026-12-08T00:23:59+00:00",
+          "por_pessoa": 5122
         }
       ],
       "origem": "BCN",
@@ -11031,6 +11184,19 @@
           "opcoes": 10,
           "quando": "2026-12-06T19:06:59+00:00",
           "por_pessoa": 5144
+        },
+        {
+          "preco_total": 10307,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDVqBRIDT1JZcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "ORY",
+          "companhia": "Tap Air Portugal",
+          "escalas": 1,
+          "duracao_min": 680,
+          "saida": "21:15",
+          "opcoes": 9,
+          "quando": "2026-12-08T00:24:08+00:00",
+          "por_pessoa": 5154
         }
       ],
       "origem": "PAR",
@@ -11918,6 +12084,19 @@
           "opcoes": 10,
           "quando": "2026-12-06T19:07:04+00:00",
           "por_pessoa": 3645
+        },
+        {
+          "preco_total": 7304,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDZqBRIDTUFEcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "MAD",
+          "companhia": "Tap Air Portugal",
+          "escalas": 1,
+          "duracao_min": 610,
+          "saida": "22:25",
+          "opcoes": 8,
+          "quando": "2026-12-08T00:24:21+00:00",
+          "por_pessoa": 3652
         }
       ],
       "origem": "MAD",
@@ -12833,6 +13012,24 @@
           "opcoes": 6,
           "quando": "2026-12-06T19:07:08+00:00",
           "por_pessoa": 4202
+        },
+        {
+          "preco_total": 7173,
+          "fonte": "SerpApi",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDZqBRIDTElTcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "LIS",
+          "companhia": "LATAM",
+          "escalas": 1,
+          "duracao_min": 1565,
+          "saida": "18:35",
+          "opcoes": 9,
+          "nivel": "low",
+          "faixa_tipica": [
+            8900,
+            13000
+          ],
+          "quando": "2026-12-08T00:27:03+00:00",
+          "por_pessoa": 3586
         }
       ],
       "origem": "LIS",
@@ -13796,6 +13993,19 @@
           "opcoes": 7,
           "quando": "2026-12-06T19:07:13+00:00",
           "por_pessoa": 4846
+        },
+        {
+          "preco_total": 10176,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDZqBRIDQkNOcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "BCN",
+          "companhia": "Turkish Airlines + LATAM",
+          "escalas": 2,
+          "duracao_min": 1135,
+          "saida": "12:05",
+          "opcoes": 7,
+          "quando": "2026-12-08T00:24:30+00:00",
+          "por_pessoa": 5088
         }
       ],
       "origem": "BCN",
@@ -14704,6 +14914,19 @@
           "opcoes": 9,
           "quando": "2026-12-06T19:07:22+00:00",
           "por_pessoa": 5561
+        },
+        {
+          "preco_total": 11144,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDZqBRIDT1JZcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "ORY",
+          "companhia": "Tap Air Portugal + LATAM",
+          "escalas": 3,
+          "duracao_min": 835,
+          "saida": "14:40",
+          "opcoes": 7,
+          "quando": "2026-12-08T00:24:39+00:00",
+          "por_pessoa": 5572
         }
       ],
       "origem": "PAR",
@@ -15657,6 +15880,19 @@
           ],
           "quando": "2026-12-06T19:08:51+00:00",
           "por_pessoa": 12536
+        },
+        {
+          "preco_total": 26413,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDNqBRIDTUFEcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "MAD",
+          "companhia": "Tap Air Portugal + Azul",
+          "escalas": 2,
+          "duracao_min": 635,
+          "saida": "20:10",
+          "opcoes": 11,
+          "quando": "2026-12-08T00:24:52+00:00",
+          "por_pessoa": 13206
         }
       ],
       "origem": "MAD",
@@ -16585,6 +16821,19 @@
           "opcoes": 15,
           "quando": "2026-12-06T19:07:30+00:00",
           "por_pessoa": 15504
+        },
+        {
+          "preco_total": 31070,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDNqBRIDTElTcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "LIS",
+          "companhia": "Air Europa + LATAM",
+          "escalas": 2,
+          "duracao_min": 840,
+          "saida": "20:05",
+          "opcoes": 16,
+          "quando": "2026-12-08T00:24:56+00:00",
+          "por_pessoa": 15535
         }
       ],
       "origem": "LIS",
@@ -17535,6 +17784,19 @@
           "opcoes": 18,
           "quando": "2026-12-06T19:07:35+00:00",
           "por_pessoa": 13278
+        },
+        {
+          "preco_total": 26608,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDNqBRIDQkNOcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "BCN",
+          "companhia": "Tap Air Portugal + Gol",
+          "escalas": 2,
+          "duracao_min": 745,
+          "saida": "15:00",
+          "opcoes": 14,
+          "quando": "2026-12-08T00:25:01+00:00",
+          "por_pessoa": 13304
         }
       ],
       "origem": "BCN",
@@ -18448,6 +18710,19 @@
           "opcoes": 10,
           "quando": "2026-12-06T19:07:43+00:00",
           "por_pessoa": 12424
+        },
+        {
+          "preco_total": 24897,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDNqBRIDT1JZcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "ORY",
+          "companhia": "Air Europa + Gol",
+          "escalas": 2,
+          "duracao_min": 890,
+          "saida": "19:30",
+          "opcoes": 9,
+          "quando": "2026-12-08T00:25:10+00:00",
+          "por_pessoa": 12448
         }
       ],
       "origem": "PAR",
@@ -19371,6 +19646,19 @@
           "opcoes": 12,
           "quando": "2026-12-06T19:07:48+00:00",
           "por_pessoa": 13180
+        },
+        {
+          "preco_total": 27170,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDRqBRIDTUFEcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "MAD",
+          "companhia": "Tap Air Portugal + LATAM",
+          "escalas": 2,
+          "duracao_min": 775,
+          "saida": "06:35",
+          "opcoes": 11,
+          "quando": "2026-12-08T00:25:23+00:00",
+          "por_pessoa": 13585
         }
       ],
       "origem": "MAD",
@@ -20286,6 +20574,19 @@
           "opcoes": 7,
           "quando": "2026-12-06T19:07:52+00:00",
           "por_pessoa": 15504
+        },
+        {
+          "preco_total": 31070,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDRqBRIDTElTcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "LIS",
+          "companhia": "Air Europa + LATAM",
+          "escalas": 2,
+          "duracao_min": 840,
+          "saida": "20:05",
+          "opcoes": 8,
+          "quando": "2026-12-08T00:25:27+00:00",
+          "por_pessoa": 15535
         }
       ],
       "origem": "LIS",
@@ -21239,6 +21540,19 @@
           "opcoes": 13,
           "quando": "2026-12-06T19:07:57+00:00",
           "por_pessoa": 12648
+        },
+        {
+          "preco_total": 26634,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDRqBRIDQkNOcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "BCN",
+          "companhia": "Tap Air Portugal + Gol",
+          "escalas": 2,
+          "duracao_min": 675,
+          "saida": "20:25",
+          "opcoes": 10,
+          "quando": "2026-12-08T00:25:32+00:00",
+          "por_pessoa": 13317
         }
       ],
       "origem": "BCN",
@@ -22152,6 +22466,19 @@
           "opcoes": 11,
           "quando": "2026-12-06T19:08:05+00:00",
           "por_pessoa": 12424
+        },
+        {
+          "preco_total": 24897,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDRqBRIDT1JZcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "ORY",
+          "companhia": "Air Europa + LATAM",
+          "escalas": 2,
+          "duracao_min": 885,
+          "saida": "10:55",
+          "opcoes": 10,
+          "quando": "2026-12-08T00:25:41+00:00",
+          "por_pessoa": 12448
         }
       ],
       "origem": "PAR",
@@ -23054,6 +23381,19 @@
           "opcoes": 10,
           "quando": "2026-12-06T19:08:10+00:00",
           "por_pessoa": 10684
+        },
+        {
+          "preco_total": 26975,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDVqBRIDTUFEcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "MAD",
+          "companhia": "Tap Air Portugal + Gol",
+          "escalas": 2,
+          "duracao_min": 800,
+          "saida": "20:10",
+          "opcoes": 7,
+          "quando": "2026-12-08T00:25:54+00:00",
+          "por_pessoa": 13488
         }
       ],
       "origem": "MAD",
@@ -23897,6 +24237,19 @@
           "opcoes": 7,
           "quando": "2026-12-06T19:08:14+00:00",
           "por_pessoa": 13096
+        },
+        {
+          "preco_total": 26244,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDVqBRIDTElTcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "LIS",
+          "companhia": "Air Europa + LATAM",
+          "escalas": 2,
+          "duracao_min": 840,
+          "saida": "16:05",
+          "opcoes": 6,
+          "quando": "2026-12-08T00:25:58+00:00",
+          "por_pessoa": 13122
         }
       ],
       "origem": "LIS",
@@ -24828,6 +25181,19 @@
           "opcoes": 9,
           "quando": "2026-12-06T19:08:18+00:00",
           "por_pessoa": 10757
+        },
+        {
+          "preco_total": 26825,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDVqBRIDQkNOcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "BCN",
+          "companhia": "Tap Air Portugal + LATAM",
+          "escalas": 2,
+          "duracao_min": 685,
+          "saida": "15:00",
+          "opcoes": 8,
+          "quando": "2026-12-08T00:26:03+00:00",
+          "por_pessoa": 13412
         }
       ],
       "origem": "BCN",
@@ -25718,6 +26084,19 @@
           "opcoes": 8,
           "quando": "2026-12-06T19:08:27+00:00",
           "por_pessoa": 12424
+        },
+        {
+          "preco_total": 24897,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDVqBRIDT1JZcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "ORY",
+          "companhia": "Air Europa + Gol",
+          "escalas": 2,
+          "duracao_min": 890,
+          "saida": "19:30",
+          "opcoes": 8,
+          "quando": "2026-12-08T00:26:11+00:00",
+          "por_pessoa": 12448
         }
       ],
       "origem": "PAR",
@@ -26594,6 +26973,19 @@
           "opcoes": 10,
           "quando": "2026-12-06T19:08:32+00:00",
           "por_pessoa": 10684
+        },
+        {
+          "preco_total": 26975,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDZqBRIDTUFEcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "MAD",
+          "companhia": "Tap Air Portugal + Gol",
+          "escalas": 2,
+          "duracao_min": 800,
+          "saida": "20:10",
+          "opcoes": 9,
+          "quando": "2026-12-08T00:26:24+00:00",
+          "por_pessoa": 13488
         }
       ],
       "origem": "MAD",
@@ -27481,6 +27873,19 @@
           "opcoes": 6,
           "quando": "2026-12-06T19:08:36+00:00",
           "por_pessoa": 13096
+        },
+        {
+          "preco_total": 26244,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDZqBRIDTElTcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "LIS",
+          "companhia": "Air Europa + LATAM",
+          "escalas": 2,
+          "duracao_min": 840,
+          "saida": "20:05",
+          "opcoes": 6,
+          "quando": "2026-12-08T00:26:28+00:00",
+          "por_pessoa": 13122
         }
       ],
       "origem": "LIS",
@@ -28418,6 +28823,19 @@
           "opcoes": 13,
           "quando": "2026-12-06T19:08:40+00:00",
           "por_pessoa": 13572
+        },
+        {
+          "preco_total": 26825,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDZqBRIDQkNOcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "BCN",
+          "companhia": "Tap Air Portugal + LATAM",
+          "escalas": 2,
+          "duracao_min": 685,
+          "saida": "15:00",
+          "opcoes": 12,
+          "quando": "2026-12-08T00:26:33+00:00",
+          "por_pessoa": 13412
         }
       ],
       "origem": "BCN",
@@ -29308,6 +29726,19 @@
           "opcoes": 7,
           "quando": "2026-12-06T19:08:49+00:00",
           "por_pessoa": 12948
+        },
+        {
+          "preco_total": 36482,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDZqBRIDQ0RHcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "CDG",
+          "companhia": "ITA + LATAM",
+          "escalas": 2,
+          "duracao_min": 970,
+          "saida": "18:15",
+          "opcoes": 9,
+          "quando": "2026-12-08T00:26:42+00:00",
+          "por_pessoa": 18241
         }
       ],
       "origem": "PAR",
@@ -29499,6 +29930,19 @@
           "opcoes": 11,
           "quando": "2026-11-22T18:21:14+00:00",
           "por_pessoa": 14942
+        },
+        {
+          "preco_total": 28343,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDNqBRIDRkNPcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "FCO",
+          "companhia": "Tap Air Portugal + Gol",
+          "escalas": 2,
+          "duracao_min": 905,
+          "saida": "17:45",
+          "opcoes": 9,
+          "quando": "2026-12-08T00:25:18+00:00",
+          "por_pessoa": 14172
         }
       ],
       "origem": "ROM",
@@ -29868,6 +30312,19 @@
           "opcoes": 10,
           "quando": "2026-12-06T19:21:27+00:00",
           "por_pessoa": 11662
+        },
+        {
+          "preco_total": 28343,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDVqBRIDRkNPcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "FCO",
+          "companhia": "Tap Air Portugal + Gol",
+          "escalas": 2,
+          "duracao_min": 905,
+          "saida": "17:45",
+          "opcoes": 7,
+          "quando": "2026-12-08T00:26:20+00:00",
+          "por_pessoa": 14172
         }
       ],
       "origem": "ROM",
@@ -30046,6 +30503,19 @@
           "opcoes": 12,
           "quando": "2026-12-06T19:21:27+00:00",
           "por_pessoa": 11662
+        },
+        {
+          "preco_total": 23397,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDZqBRIDRkNPcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "FCO",
+          "companhia": "Tap Air Portugal",
+          "escalas": 1,
+          "duracao_min": 715,
+          "saida": "20:00",
+          "opcoes": 10,
+          "quando": "2026-12-08T00:26:50+00:00",
+          "por_pessoa": 11698
         }
       ],
       "origem": "ROM",
@@ -30081,6 +30551,19 @@
           "opcoes": 9,
           "quando": "2026-12-06T19:21:27+00:00",
           "por_pessoa": 5088
+        },
+        {
+          "preco_total": 9873,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDNqBRIDTVhQcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "MXP",
+          "companhia": "Tap Air Portugal + Gol",
+          "escalas": 2,
+          "duracao_min": 745,
+          "saida": "11:50",
+          "opcoes": 7,
+          "quando": "2026-12-08T00:23:10+00:00",
+          "por_pessoa": 4936
         }
       ],
       "origem": "MIL",
@@ -30089,17 +30572,17 @@
       "classe": "economy",
       "tipo": "alternativa",
       "menor": {
-        "preco_total": 10176,
+        "preco_total": 9873,
         "fonte": "fast-flights",
         "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDNqBRIDTVhQcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
         "aeroporto": "MXP",
-        "companhia": "Air Europa",
-        "escalas": 1,
-        "duracao_min": 680,
-        "saida": "18:20",
-        "opcoes": 9,
-        "quando": "2026-12-06T19:21:27+00:00",
-        "por_pessoa": 5088
+        "companhia": "Tap Air Portugal + Gol",
+        "escalas": 2,
+        "duracao_min": 745,
+        "saida": "11:50",
+        "opcoes": 7,
+        "quando": "2026-12-08T00:23:10+00:00",
+        "por_pessoa": 4936
       }
     },
     "MIL-SSA|2027-07-05|economy": {
@@ -30151,6 +30634,19 @@
           "opcoes": 8,
           "quando": "2026-12-06T19:21:27+00:00",
           "por_pessoa": 3978
+        },
+        {
+          "preco_total": 11335,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDZqBRIDTVhQcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "MXP",
+          "companhia": "Air France + Gol",
+          "escalas": 2,
+          "duracao_min": 900,
+          "saida": "06:45",
+          "opcoes": 6,
+          "quando": "2026-12-08T00:24:43+00:00",
+          "por_pessoa": 5668
         }
       ],
       "origem": "MIL",
@@ -30186,6 +30682,19 @@
           "opcoes": 7,
           "quando": "2026-12-06T19:21:27+00:00",
           "por_pessoa": 4718
+        },
+        {
+          "preco_total": 10327,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDNqBRIDRkNPcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "FCO",
+          "companhia": "Air Europa",
+          "escalas": 1,
+          "duracao_min": 695,
+          "saida": "18:35",
+          "opcoes": 6,
+          "quando": "2026-12-08T00:23:15+00:00",
+          "por_pessoa": 5164
         }
       ],
       "origem": "ROM",
@@ -30221,6 +30730,19 @@
           "opcoes": 8,
           "quando": "2026-12-06T19:21:27+00:00",
           "por_pessoa": 4858
+        },
+        {
+          "preco_total": 9736,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDRqBRIDRkNPcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "FCO",
+          "companhia": "Tap Air Portugal",
+          "escalas": 1,
+          "duracao_min": 715,
+          "saida": "20:00",
+          "opcoes": 6,
+          "quando": "2026-12-08T00:23:46+00:00",
+          "por_pessoa": 4868
         }
       ],
       "origem": "ROM",
@@ -30256,6 +30778,19 @@
           "opcoes": 8,
           "quando": "2026-12-06T19:21:27+00:00",
           "por_pessoa": 4228
+        },
+        {
+          "preco_total": 9454,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDVqBRIDRkNPcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "FCO",
+          "companhia": "Aerolineas Argentinas",
+          "escalas": 1,
+          "duracao_min": 1125,
+          "saida": "19:15",
+          "opcoes": 8,
+          "quando": "2026-12-08T00:24:17+00:00",
+          "por_pessoa": 4727
         }
       ],
       "origem": "ROM",
@@ -30291,6 +30826,19 @@
           "opcoes": 8,
           "quando": "2026-12-06T19:21:27+00:00",
           "por_pessoa": 4228
+        },
+        {
+          "preco_total": 8474,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDZqBRIDRkNPcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "FCO",
+          "companhia": "Tap Air Portugal",
+          "escalas": 1,
+          "duracao_min": 715,
+          "saida": "20:00",
+          "opcoes": 9,
+          "quando": "2026-12-08T00:24:47+00:00",
+          "por_pessoa": 4237
         }
       ],
       "origem": "ROM",
@@ -30396,6 +30944,19 @@
           "opcoes": 9,
           "quando": "2026-12-06T19:21:27+00:00",
           "por_pessoa": 12750
+        },
+        {
+          "preco_total": 23378,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDZqBRIDTVhQcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "MXP",
+          "companhia": "Tap Air Portugal",
+          "escalas": 1,
+          "duracao_min": 705,
+          "saida": "20:00",
+          "opcoes": 9,
+          "quando": "2026-12-08T00:26:46+00:00",
+          "por_pessoa": 11689
         }
       ],
       "origem": "MIL",
@@ -30404,98 +30965,64 @@
       "classe": "business",
       "tipo": "alternativa",
       "menor": {
-        "preco_total": 25500,
+        "preco_total": 23378,
         "fonte": "fast-flights",
         "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDZqBRIDTVhQcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
         "aeroporto": "MXP",
-        "companhia": "Air Europa + LATAM",
-        "escalas": 2,
-        "duracao_min": 910,
-        "saida": "15:30",
+        "companhia": "Tap Air Portugal",
+        "escalas": 1,
+        "duracao_min": 705,
+        "saida": "20:00",
         "opcoes": 9,
-        "quando": "2026-12-06T19:21:27+00:00",
-        "por_pessoa": 12750
+        "quando": "2026-12-08T00:26:46+00:00",
+        "por_pessoa": 11689
       }
+    },
+    "MIL-SSA|2027-07-04|economy": {
+      "leituras": [
+        {
+          "preco_total": 9603,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDRqBRIDTVhQcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "MXP",
+          "companhia": "Tap Air Portugal",
+          "escalas": 1,
+          "duracao_min": 705,
+          "saida": "05:50",
+          "opcoes": 8,
+          "quando": "2026-12-08T00:23:41+00:00",
+          "por_pessoa": 4802
+        }
+      ],
+      "origem": "MIL",
+      "cidade": "Milão",
+      "data": "2027-07-04",
+      "classe": "economy",
+      "tipo": "alternativa",
+      "menor": {
+        "preco_total": 9603,
+        "fonte": "fast-flights",
+        "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDRqBRIDTVhQcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+        "aeroporto": "MXP",
+        "companhia": "Tap Air Portugal",
+        "escalas": 1,
+        "duracao_min": 705,
+        "saida": "05:50",
+        "opcoes": 8,
+        "quando": "2026-12-08T00:23:41+00:00",
+        "por_pessoa": 4802
+      }
+    },
+    "MIL-SSA|2027-07-03|business": {
+      "leituras": [],
+      "origem": "MIL",
+      "cidade": "Milão",
+      "data": "2027-07-03",
+      "classe": "business",
+      "tipo": "alternativa"
     }
   },
   "alertas": [
-    {
-      "de": 9275,
-      "para": 8942,
-      "economia": 333,
-      "tipo": "queda",
-      "combo": "BCN-SSA|2027-07-03|economy",
-      "cidade": "Barcelona",
-      "data": "2027-07-03",
-      "classe": "economy",
-      "quando": "2026-11-13T18:30:03+00:00"
-    },
-    {
-      "de": 8359,
-      "para": 8341,
-      "economia": 18,
-      "tipo": "queda",
-      "combo": "BCN-SSA|2027-07-04|economy",
-      "cidade": "Barcelona",
-      "data": "2027-07-04",
-      "classe": "economy",
-      "quando": "2026-11-13T18:30:12+00:00"
-    },
-    {
-      "de": 8359,
-      "para": 8341,
-      "economia": 18,
-      "tipo": "queda",
-      "combo": "BCN-SSA|2027-07-05|economy",
-      "cidade": "Barcelona",
-      "data": "2027-07-05",
-      "classe": "economy",
-      "quando": "2026-11-13T18:30:15+00:00"
-    },
-    {
-      "de": 8359,
-      "para": 8341,
-      "economia": 18,
-      "tipo": "queda",
-      "combo": "BCN-SSA|2027-07-06|economy",
-      "cidade": "Barcelona",
-      "data": "2027-07-06",
-      "classe": "economy",
-      "quando": "2026-11-13T18:30:20+00:00"
-    },
-    {
-      "de": 25480,
-      "para": 25425,
-      "economia": 55,
-      "tipo": "queda",
-      "combo": "BCN-SSA|2027-07-03|business",
-      "cidade": "Barcelona",
-      "data": "2027-07-03",
-      "classe": "business",
-      "quando": "2026-11-13T18:30:27+00:00"
-    },
-    {
-      "de": 31260,
-      "para": 26488,
-      "economia": 4772,
-      "tipo": "queda",
-      "combo": "LIS-SSA|2027-07-05|business",
-      "cidade": "Lisboa",
-      "data": "2027-07-05",
-      "classe": "business",
-      "quando": "2026-11-14T16:55:21+00:00"
-    },
-    {
-      "de": 11708,
-      "para": 10312,
-      "economia": 1396,
-      "tipo": "queda",
-      "combo": "LIS-SSA|2027-07-04|economy",
-      "cidade": "Lisboa",
-      "data": "2027-07-04",
-      "classe": "economy",
-      "quando": "2026-11-14T16:56:11+00:00"
-    },
     {
       "de": 28803,
       "para": 28607,
@@ -33718,16 +34245,86 @@
       "data": "2027-07-06",
       "classe": "business",
       "quando": "2026-12-06T19:21:27+00:00"
+    },
+    {
+      "de": 10176,
+      "para": 9873,
+      "economia": 303,
+      "tipo": "recorde",
+      "combo": "MIL-SSA|2027-07-03|economy",
+      "cidade": "Milão",
+      "data": "2027-07-03",
+      "classe": "economy",
+      "quando": "2026-12-08T00:23:10+00:00"
+    },
+    {
+      "de": 8179,
+      "para": 7750,
+      "economia": 429,
+      "tipo": "queda",
+      "combo": "MAD-SSA|2027-07-04|economy",
+      "cidade": "Madrid",
+      "data": "2027-07-04",
+      "classe": "economy",
+      "quando": "2026-12-08T00:23:19+00:00"
+    },
+    {
+      "de": 29885,
+      "para": 28343,
+      "economia": 1542,
+      "tipo": "queda",
+      "combo": "ROM-SSA|2027-07-03|business",
+      "cidade": "Roma",
+      "data": "2027-07-03",
+      "classe": "business",
+      "quando": "2026-12-08T00:25:18+00:00"
+    },
+    {
+      "de": 27143,
+      "para": 26825,
+      "economia": 318,
+      "tipo": "queda",
+      "combo": "BCN-SSA|2027-07-06|business",
+      "cidade": "Barcelona",
+      "data": "2027-07-06",
+      "classe": "business",
+      "quando": "2026-12-08T00:26:33+00:00"
+    },
+    {
+      "de": 25500,
+      "para": 23378,
+      "economia": 2122,
+      "tipo": "recorde",
+      "combo": "MIL-SSA|2027-07-06|business",
+      "cidade": "Milão",
+      "data": "2027-07-06",
+      "classe": "business",
+      "quando": "2026-12-08T00:26:46+00:00"
+    },
+    {
+      "de": 10333,
+      "para": 5774,
+      "economia": 4559,
+      "tipo": "queda",
+      "combo": "LIS-SSA|2027-07-03|economy",
+      "cidade": "Lisboa",
+      "data": "2027-07-03",
+      "classe": "economy",
+      "quando": "2026-12-08T00:26:58+00:00"
+    },
+    {
+      "de": 8404,
+      "para": 7173,
+      "economia": 1231,
+      "tipo": "queda",
+      "combo": "LIS-SSA|2027-07-06|economy",
+      "cidade": "Lisboa",
+      "data": "2027-07-06",
+      "classe": "economy",
+      "quando": "2026-12-08T00:27:03+00:00"
     }
   ],
   "execucoes": [
-    {
-      "quando": "2026-10-07T17:42:28+00:00",
-      "ok": 32,
-      "falhas": 0,
-      "via_serpapi": 8,
-      "detalhes": []
-    },
     {
       "quando": "2026-10-08T17:46:43+00:00",
       "ok": 32,
@@ -34383,12 +34980,25 @@
           ]
         }
       }
+    },
+    {
+      "quando": "2026-12-08T00:22:48+00:00",
+      "ok": 43,
+      "falhas": 5,
+      "via_serpapi": 3,
+      "detalhes": [
+        "Milão 03/07 Executiva: fast-flights: MXP: no flights found; received error",
+        "Milão 05/07 Econômica: fast-flights: MXP: no flights found; received error",
+        "Milão 04/07 Executiva: fast-flights: MXP: 'NoneType' object has no attribute 'text'",
+        "Roma 04/07 Executiva: fast-flights: FCO: no flights found; received error",
+        "Milão 05/07 Executiva: fast-flights: MXP: 'NoneType' object has no attribute 'text'"
+      ]
     }
   ],
   "uso_serpapi": {
     "2026-10": 240,
     "2026-11": 193,
-    "2026-12": 27
+    "2026-12": 30
   },
   "config": {
     "destino": "SSA",
@@ -35028,5 +35638,5 @@
     },
     "dia_da_semana": "domingo"
   },
-  "atualizado_em": "2026-12-06T19:21:27+00:00"
+  "atualizado_em": "2026-12-08T00:27:03+00:00"
 }
