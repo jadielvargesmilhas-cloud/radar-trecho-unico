@@ -11584,6 +11584,24 @@
           "opcoes": 7,
           "quando": "2026-12-16T04:59:01+00:00",
           "por_pessoa": 5145
+        },
+        {
+          "preco_total": 8122,
+          "fonte": "SerpApi",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDVqBRIDQkNOcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "BCN",
+          "companhia": "Tap Air Portugal",
+          "escalas": 1,
+          "duracao_min": 1705,
+          "saida": "22:40",
+          "opcoes": 8,
+          "nivel": "low",
+          "faixa_tipica": [
+            9300,
+            12000
+          ],
+          "quando": "2026-12-18T16:42:05+00:00",
+          "por_pessoa": 4061
         }
       ],
       "origem": "BCN",
@@ -12609,6 +12627,24 @@
           "opcoes": 6,
           "quando": "2026-12-16T04:59:09+00:00",
           "por_pessoa": 6237
+        },
+        {
+          "preco_total": 8860,
+          "fonte": "SerpApi",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDVqBRIDT1JZcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "ORY",
+          "companhia": "Tap Air Portugal",
+          "escalas": 1,
+          "duracao_min": 1790,
+          "saida": "21:15",
+          "opcoes": 11,
+          "nivel": "low",
+          "faixa_tipica": [
+            9100,
+            12000
+          ],
+          "quando": "2026-12-18T16:42:07+00:00",
+          "por_pessoa": 4430
         }
       ],
       "origem": "PAR",
@@ -13628,6 +13664,24 @@
           "opcoes": 8,
           "quando": "2026-12-16T04:59:18+00:00",
           "por_pessoa": 3668
+        },
+        {
+          "preco_total": 7080,
+          "fonte": "SerpApi",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDZqBRIDTUFEcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "MAD",
+          "companhia": "Tap Air Portugal",
+          "escalas": 1,
+          "duracao_min": 805,
+          "saida": "13:40",
+          "opcoes": 6,
+          "nivel": "low",
+          "faixa_tipica": [
+            8500,
+            11000
+          ],
+          "quando": "2026-12-18T16:42:16+00:00",
+          "por_pessoa": 3540
         }
       ],
       "origem": "MAD",
@@ -14667,6 +14721,24 @@
           "opcoes": 6,
           "quando": "2026-12-16T04:59:22+00:00",
           "por_pessoa": 4228
+        },
+        {
+          "preco_total": 7072,
+          "fonte": "SerpApi",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDZqBRIDTElTcgUSA1NTQUICAQFIAZgBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "LIS",
+          "companhia": "LATAM",
+          "escalas": 1,
+          "duracao_min": 1215,
+          "saida": "18:35",
+          "opcoes": 7,
+          "nivel": "low",
+          "faixa_tipica": [
+            8700,
+            13000
+          ],
+          "quando": "2026-12-18T16:42:19+00:00",
+          "por_pessoa": 3536
         }
       ],
       "origem": "LIS",
@@ -17890,6 +17962,21 @@
           "opcoes": 8,
           "quando": "2026-12-16T04:59:44+00:00",
           "por_pessoa": 13264
+        },
+        {
+          "preco_total": 24598,
+          "fonte": "SerpApi",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDNqBRIDTUFEcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "MAD",
+          "companhia": "Air France",
+          "escalas": 1,
+          "duracao_min": 855,
+          "saida": "06:00",
+          "opcoes": 12,
+          "nivel": null,
+          "faixa_tipica": null,
+          "quando": "2026-12-18T16:42:24+00:00",
+          "por_pessoa": 12299
         }
       ],
       "origem": "MAD",
@@ -18927,6 +19014,24 @@
           "opcoes": 11,
           "quando": "2026-12-16T04:59:48+00:00",
           "por_pessoa": 13180
+        },
+        {
+          "preco_total": 25606,
+          "fonte": "SerpApi",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDNqBRIDTElTcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "LIS",
+          "companhia": "Air Europa + Gol",
+          "escalas": 2,
+          "duracao_min": 1165,
+          "saida": "20:05",
+          "opcoes": 9,
+          "nivel": "typical",
+          "faixa_tipica": [
+            22000,
+            30000
+          ],
+          "quando": "2026-12-18T16:42:27+00:00",
+          "por_pessoa": 12803
         }
       ],
       "origem": "LIS",
@@ -18935,17 +19040,22 @@
       "classe": "business",
       "tipo": "principal",
       "menor": {
-        "preco_total": 25637,
-        "fonte": "fast-flights",
+        "preco_total": 25606,
+        "fonte": "SerpApi",
         "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDNqBRIDTElTcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
         "aeroporto": "LIS",
         "companhia": "Air Europa + Gol",
         "escalas": 2,
-        "duracao_min": 845,
-        "saida": "11:35",
-        "opcoes": 10,
-        "quando": "2026-11-27T19:51:24+00:00",
-        "por_pessoa": 12818
+        "duracao_min": 1165,
+        "saida": "20:05",
+        "opcoes": 9,
+        "nivel": "typical",
+        "faixa_tipica": [
+          22000,
+          30000
+        ],
+        "quando": "2026-12-18T16:42:27+00:00",
+        "por_pessoa": 12803
       }
     },
     "BCN-SSA|2027-07-03|business": {
@@ -19978,6 +20088,21 @@
           "opcoes": 10,
           "quando": "2026-12-16T04:59:52+00:00",
           "por_pessoa": 13376
+        },
+        {
+          "preco_total": 24174,
+          "fonte": "SerpApi",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDNqBRIDQkNOcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "BCN",
+          "companhia": "Air France",
+          "escalas": 1,
+          "duracao_min": 845,
+          "saida": "06:10",
+          "opcoes": 10,
+          "nivel": null,
+          "faixa_tipica": null,
+          "quando": "2026-12-18T16:42:30+00:00",
+          "por_pessoa": 12087
         }
       ],
       "origem": "BCN",
@@ -21008,6 +21133,24 @@
           "opcoes": 13,
           "quando": "2026-12-16T05:00:01+00:00",
           "por_pessoa": 12503
+        },
+        {
+          "preco_total": 24144,
+          "fonte": "SerpApi",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDNqBRIDT1JZcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "ORY",
+          "companhia": "Air Europa + Gol",
+          "escalas": 2,
+          "duracao_min": 1260,
+          "saida": "19:30",
+          "opcoes": 10,
+          "nivel": "typical",
+          "faixa_tipica": [
+            24000,
+            29000
+          ],
+          "quando": "2026-12-18T16:42:32+00:00",
+          "por_pessoa": 12072
         }
       ],
       "origem": "PAR",
@@ -24131,6 +24274,19 @@
           ],
           "quando": "2026-12-16T05:01:33+00:00",
           "por_pessoa": 10826
+        },
+        {
+          "preco_total": 24508,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDRqBRIDQkNOcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "BCN",
+          "companhia": "KLM + Air France",
+          "escalas": 2,
+          "duracao_min": 820,
+          "saida": "19:50",
+          "opcoes": 12,
+          "quando": "2026-12-18T16:41:00+00:00",
+          "por_pessoa": 12254
         }
       ],
       "origem": "BCN",
@@ -31088,6 +31244,19 @@
           ],
           "quando": "2026-12-16T05:01:49+00:00",
           "por_pessoa": 13128
+        },
+        {
+          "preco_total": 25707,
+          "fonte": "fast-flights",
+          "link": "https://www.google.com/travel/flights?tfs=GhoSCjIwMjctMDctMDZqBRIDTElTcgUSA1NTQUICAQFIA5gBAg%3D%3D&hl=pt-BR&curr=BRL",
+          "aeroporto": "LIS",
+          "companhia": "Air Europa + Gol",
+          "escalas": 2,
+          "duracao_min": 845,
+          "saida": "20:05",
+          "opcoes": 6,
+          "quando": "2026-12-18T16:41:46+00:00",
+          "por_pessoa": 12854
         }
       ],
       "origem": "LIS",
@@ -35391,105 +35560,6 @@
   },
   "alertas": [
     {
-      "de": 22241,
-      "para": 21935,
-      "economia": 306,
-      "tipo": "queda",
-      "combo": "BCN-SSA|2027-07-04|business",
-      "cidade": "Barcelona",
-      "data": "2027-07-04",
-      "classe": "business",
-      "quando": "2026-11-26T20:03:26+00:00"
-    },
-    {
-      "de": 25684,
-      "para": 25332,
-      "economia": 352,
-      "tipo": "queda",
-      "combo": "PAR-SSA|2027-07-04|business",
-      "cidade": "Paris",
-      "data": "2027-07-04",
-      "classe": "business",
-      "quando": "2026-11-26T20:03:34+00:00"
-    },
-    {
-      "de": 27072,
-      "para": 26704,
-      "economia": 368,
-      "tipo": "queda",
-      "combo": "LIS-SSA|2027-07-05|business",
-      "cidade": "Lisboa",
-      "data": "2027-07-05",
-      "classe": "business",
-      "quando": "2026-11-26T20:03:43+00:00"
-    },
-    {
-      "de": 25684,
-      "para": 25332,
-      "economia": 352,
-      "tipo": "queda",
-      "combo": "PAR-SSA|2027-07-05|business",
-      "cidade": "Paris",
-      "data": "2027-07-05",
-      "classe": "business",
-      "quando": "2026-11-26T20:03:56+00:00"
-    },
-    {
-      "de": 27826,
-      "para": 27067,
-      "economia": 759,
-      "tipo": "queda",
-      "combo": "MAD-SSA|2027-07-06|business",
-      "cidade": "Madrid",
-      "data": "2027-07-06",
-      "classe": "business",
-      "quando": "2026-11-26T20:04:01+00:00"
-    },
-    {
-      "de": 27669,
-      "para": 21935,
-      "economia": 5734,
-      "tipo": "queda",
-      "combo": "BCN-SSA|2027-07-06|business",
-      "cidade": "Barcelona",
-      "data": "2027-07-06",
-      "classe": "business",
-      "quando": "2026-11-26T20:04:09+00:00"
-    },
-    {
-      "de": 10673,
-      "para": 5299,
-      "economia": 5374,
-      "tipo": "recorde",
-      "combo": "LIS-SSA|2027-07-03|economy",
-      "cidade": "Lisboa",
-      "data": "2027-07-03",
-      "classe": "economy",
-      "quando": "2026-11-26T20:04:23+00:00"
-    },
-    {
-      "de": 10163,
-      "para": 10026,
-      "economia": 137,
-      "tipo": "queda",
-      "combo": "PAR-SSA|2027-07-04|economy",
-      "cidade": "Paris",
-      "data": "2027-07-04",
-      "classe": "economy",
-      "quando": "2026-11-26T20:04:25+00:00"
-    },
-    {
-      "de": 8052,
-      "para": 7292,
-      "economia": 760,
-      "tipo": "queda",
-      "combo": "LIS-SSA|2027-07-06|economy",
-      "cidade": "Lisboa",
-      "data": "2027-07-06",
-      "classe": "economy",
-      "quando": "2026-11-26T20:04:33+00:00"
-    },
-    {
       "de": 10496,
       "para": 8436,
       "economia": 2060,
@@ -38689,24 +38759,108 @@
       "data": "2027-07-06",
       "classe": "economy",
       "quando": "2026-12-17T17:12:39+00:00"
+    },
+    {
+      "de": 26255,
+      "para": 25707,
+      "economia": 548,
+      "tipo": "queda",
+      "combo": "LIS-SSA|2027-07-06|business",
+      "cidade": "Lisboa",
+      "data": "2027-07-06",
+      "classe": "business",
+      "quando": "2026-12-18T16:41:46+00:00"
+    },
+    {
+      "de": 10290,
+      "para": 8122,
+      "economia": 2168,
+      "tipo": "queda",
+      "combo": "BCN-SSA|2027-07-05|economy",
+      "cidade": "Barcelona",
+      "data": "2027-07-05",
+      "classe": "economy",
+      "quando": "2026-12-18T16:42:05+00:00"
+    },
+    {
+      "de": 12474,
+      "para": 8860,
+      "economia": 3614,
+      "tipo": "queda",
+      "combo": "PAR-SSA|2027-07-05|economy",
+      "cidade": "Paris",
+      "data": "2027-07-05",
+      "classe": "economy",
+      "quando": "2026-12-18T16:42:07+00:00"
+    },
+    {
+      "de": 7337,
+      "para": 7080,
+      "economia": 257,
+      "tipo": "queda",
+      "combo": "MAD-SSA|2027-07-06|economy",
+      "cidade": "Madrid",
+      "data": "2027-07-06",
+      "classe": "economy",
+      "quando": "2026-12-18T16:42:16+00:00"
+    },
+    {
+      "de": 8456,
+      "para": 7072,
+      "economia": 1384,
+      "tipo": "queda",
+      "combo": "LIS-SSA|2027-07-06|economy",
+      "cidade": "Lisboa",
+      "data": "2027-07-06",
+      "classe": "economy",
+      "quando": "2026-12-18T16:42:19+00:00"
+    },
+    {
+      "de": 26527,
+      "para": 24598,
+      "economia": 1929,
+      "tipo": "queda",
+      "combo": "MAD-SSA|2027-07-03|business",
+      "cidade": "Madrid",
+      "data": "2027-07-03",
+      "classe": "business",
+      "quando": "2026-12-18T16:42:24+00:00"
+    },
+    {
+      "de": 26359,
+      "para": 25606,
+      "economia": 753,
+      "tipo": "recorde",
+      "combo": "LIS-SSA|2027-07-03|business",
+      "cidade": "Lisboa",
+      "data": "2027-07-03",
+      "classe": "business",
+      "quando": "2026-12-18T16:42:27+00:00"
+    },
+    {
+      "de": 26751,
+      "para": 24174,
+      "economia": 2577,
+      "tipo": "queda",
+      "combo": "BCN-SSA|2027-07-03|business",
+      "cidade": "Barcelona",
+      "data": "2027-07-03",
+      "classe": "business",
+      "quando": "2026-12-18T16:42:30+00:00"
+    },
+    {
+      "de": 25006,
+      "para": 24144,
+      "economia": 862,
+      "tipo": "queda",
+      "combo": "PAR-SSA|2027-07-03|business",
+      "cidade": "Paris",
+      "data": "2027-07-03",
+      "classe": "business",
+      "quando": "2026-12-18T16:42:32+00:00"
     }
   ],
   "execucoes": [
-    {
-      "quando": "2026-10-18T14:21:19+00:00",
-      "ok": 32,
-      "falhas": 0,
-      "via_serpapi": 8,
-      "detalhes": [],
-      "descoberta": {
-        "cidades": 21,
-        "falhas": 160,
-        "promovidas": {
-          "economy": [],
-          "business": []
-        }
-      }
-    },
     {
       "quando": "2026-10-19T17:22:25+00:00",
       "ok": 32,
@@ -39474,12 +39628,50 @@
         "Madrid 05/07 Econômica: fast-flights: MAD: 'NoneType' object has no attribute 'text'",
         "Lisboa 05/07 Econômica: fast-flights: LIS: list index out of range"
       ]
+    },
+    {
+      "quando": "2026-12-18T16:38:44+00:00",
+      "ok": 10,
+      "falhas": 30,
+      "via_serpapi": 8,
+      "detalhes": [
+        "Milão 05/07 Executiva: fast-flights: MXP: list index out of range",
+        "Porto 03/07 Econômica: fast-flights: OPO: list index out of range",
+        "Porto 06/07 Econômica: fast-flights: OPO: list index out of range",
+        "Porto 04/07 Econômica: fast-flights: OPO: 'NoneType' object has no attribute 'text'",
+        "Milão 03/07 Executiva: fast-flights: MXP: list index out of range",
+        "Milão 04/07 Executiva: fast-flights: MXP: list index out of range",
+        "Porto 05/07 Econômica: fast-flights: OPO: 'NoneType' object has no attribute 'text'",
+        "Madrid 04/07 Executiva: fast-flights: MAD: 'NoneType' object has no attribute 'text'",
+        "Lisboa 04/07 Executiva: fast-flights: LIS: list index out of range",
+        "Barcelona 05/07 Executiva: fast-flights: BCN: list index out of range",
+        "Paris 05/07 Executiva: fast-flights: CDG: list index out of range; ORY: 'NoneType' object has no attribute 'text'",
+        "Barcelona 06/07 Executiva: fast-flights: BCN: list index out of range",
+        "Paris 06/07 Executiva: fast-flights: CDG: 'NoneType' object has no attribute 'text'; ORY: list index out of range",
+        "Milão 06/07 Executiva: fast-flights: MXP: list index out of range",
+        "Madrid 04/07 Econômica: fast-flights: MAD: 'NoneType' object has no attribute 'text'",
+        "Lisboa 04/07 Econômica: fast-flights: LIS: list index out of range",
+        "Paris 04/07 Econômica: fast-flights: CDG: list index out of range; ORY: 'NoneType' object has no attribute 'text'",
+        "Paris 04/07 Executiva: fast-flights: CDG: 'NoneType' object has no attribute 'text'; ORY: list index out of range",
+        "Madrid 05/07 Executiva: fast-flights: MAD: list index out of range",
+        "Lisboa 05/07 Executiva: fast-flights: LIS: 'NoneType' object has no attribute 'text'",
+        "Madrid 06/07 Executiva: fast-flights: MAD: 'NoneType' object has no attribute 'text'",
+        "Madrid 03/07 Econômica: fast-flights: MAD: 'NoneType' object has no attribute 'text'",
+        "Barcelona 03/07 Econômica: fast-flights: BCN: list index out of range",
+        "Paris 03/07 Econômica: fast-flights: CDG: 'NoneType' object has no attribute 'text'; ORY: 'NoneType' object has no attribute 'text'",
+        "Madrid 05/07 Econômica: fast-flights: MAD: 'NoneType' object has no attribute 'text'",
+        "Lisboa 05/07 Econômica: fast-flights: LIS: 'NoneType' object has no attribute 'text'",
+        "Lisboa 03/07 Econômica: fast-flights: LIS: 'NoneType' object has no attribute 'text'",
+        "Barcelona 04/07 Econômica: fast-flights: BCN: 'NoneType' object has no attribute 'text'",
+        "Barcelona 06/07 Econômica: fast-flights: BCN: 'NoneType' object has no attribute 'text'",
+        "Paris 06/07 Econômica: fast-flights: CDG: list index out of range; ORY: 'NoneType' object has no attribute 'text'"
+      ]
     }
   ],
   "uso_serpapi": {
     "2026-10": 240,
     "2026-11": 193,
-    "2026-12": 108
+    "2026-12": 116
   },
   "config": {
     "destino": "SSA",
@@ -40105,5 +40297,5 @@
     },
     "dia_da_semana": "domingo"
   },
-  "atualizado_em": "2026-12-17T17:12:39+00:00"
+  "atualizado_em": "2026-12-18T16:42:32+00:00"
 }
